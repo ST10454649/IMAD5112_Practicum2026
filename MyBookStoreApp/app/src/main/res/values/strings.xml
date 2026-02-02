@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Book Store App</string>
+    <string name="the_author">The author</string>
+    <string name="the_comment">The comment</string>
+    <string name="display_to_book_review">Display to Book Review</string>
+    <string name="button">Button</string>
+    <string name="the_rating">The rating</string>
+    <string name="next">Next</string>
+    <string name="kindly_press_the_button_bellow_to_display_and_add_information">Kindly press the button bellow to display and add information</string>
+    <string name="the_title_of_the_book">The title of the book</string>
+    <string name="average_rating">Average Rating</string>
+    <string name="back">Back</string>
+    <string name="display_books">Display Books</string>
+    <string name="title_of_the_book">Title of the book</string>
+</resources>
